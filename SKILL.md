@@ -1,12 +1,12 @@
 ---
-name: factor-seed-ideation
+name: factor-idea-generation
 description: Generate initial stock alpha seed ideas from OHLCV-style inputs using a built-in seven-layer research hierarchy plus optional user-provided papers, reports, research notes, or Custom Lens Packs. Use when an agent needs structured, economically interpretable factor hypotheses, concrete factor shapes, provenance-aware custom research lenses, or executable seed handoff before empirical evaluation or evolutionary refinement.
 license: GPL-3.0-only
 metadata:
   quantSkills:
     organization: https://github.com/quantskills
-    repository: quantskills/skill-factor-seed-ideation
-    repository_url: https://github.com/quantskills/skill-factor-seed-ideation
+    repository: X-Tech-group/skill-factor-idea-generation
+    repository_url: https://github.com/X-Tech-group/skill-factor-idea-generation
     project_type: skill
     collection: factor-ideation
     license: GPL-3.0-only
@@ -20,7 +20,7 @@ metadata:
     maintainer: Lubin Xie
 ---
 
-# Factor Seed Ideation
+# Factor Idea Generation
 
 用这个 skill 生成一批适合作为初始 seed 的因子想法，并在用户需要时把选出的想法转成可执行 seed factor。它的目标不是直接做回测、评分或多轮进化，而是先把“值得尝试的方向”系统化地产出来，再为下游评估准备规范输入。
 

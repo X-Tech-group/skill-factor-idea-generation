@@ -1,4 +1,4 @@
-# Factor Seed Ideation
+# Factor Idea Generation
 
 **简体中文** | [English](README.en.md)
 
@@ -44,7 +44,7 @@ flowchart LR
 ### 1. 只使用内置目录
 
 ```text
-使用 $factor-seed-ideation。
+使用 $factor-idea-generation。
 我只有 open、high、low、close、volume 字段。
 请生成 10 个带具体 factor_shape 的初始因子想法，完成自检并选出 3 个优先候选。
 ```
@@ -52,7 +52,7 @@ flowchart LR
 ### 2. 临时加入一篇论文或研报
 
 ```text
-使用 $factor-seed-ideation。
+使用 $factor-idea-generation。
 除内置 Lens 外，请读取 /path/to/research_report.pdf。
 先按 custom_lens_schema.md 提取本轮可用的新 Lens，再结合 OHLCV 生成 5 个 idea。
 标明每个 Lens 是内置还是来自该研报，并保留来源和证据范围。
@@ -63,7 +63,7 @@ flowchart LR
 ### 3. 加载可复用 Lens Pack
 
 ```text
-使用 $factor-seed-ideation。
+使用 $factor-idea-generation。
 请加载 /path/to/my_custom_lenses.yaml，与内置 Lens 合并后生成 8 个 idea。
 检查字段可行性、未来信息和与内置 Lens 的重复，并保留 source_ids。
 ```
@@ -119,7 +119,7 @@ flowchart LR
 
 ## 与 Factor Pool Evolution 的关系
 
-`factor-seed-ideation` 负责提出和实现初始研究候选；`factor-pool-evolution` 负责在真实行情上计算 RankIC、RankICIR、maxCorr，并继续做 mutation/crossover。
+`factor-idea-generation` 负责提出和实现初始研究候选；`factor-pool-evolution` 负责在真实行情上计算 RankIC、RankICIR、maxCorr，并继续做 mutation/crossover。
 
 ## 运行时兼容
 
@@ -135,4 +135,3 @@ flowchart LR
 - 本项目不代表 QUANTSKILLS 官方验证、认证、背书或生产可用结论。
 
 本项目由 Lubin Xie 维护，以 [GNU General Public License v3.0 only](LICENSE) 发布，SPDX 标识为 `GPL-3.0-only`。
-

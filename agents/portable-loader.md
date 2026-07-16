@@ -3,7 +3,7 @@
 在 Hermes、OpenClaw 或其他不原生识别 `SKILL.md` 文件夹的 Agent 平台中，使用下面的提示词加载本 Skill。
 
 ```text
-你可以访问一个名为 factor-seed-ideation 的本地 Skill，路径是：
+你可以访问一个名为 factor-idea-generation 的本地 Skill，路径是：
 
 <FACTOR_SEED_IDEATION_SKILL_ROOT>
 

@@ -2,7 +2,7 @@
 
 ## 2026-07-14 Integration Check
 
-本次检查验证 `factor-seed-ideation` 与 `factor-pool-evolution` 的文件和代码接口是否可运行。
+本次检查验证 `factor-idea-generation` 与 `factor-pool-evolution` 的文件和代码接口是否可运行。
 
 验证输入：
 

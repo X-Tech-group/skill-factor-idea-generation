@@ -1,4 +1,4 @@
-# Factor Seed Ideation
+# Factor Idea Generation
 
 [简体中文](README.md) | **English**
 
@@ -44,14 +44,14 @@ The Skill does not calculate RankIC, RankICIR, or backtest returns. Real market 
 Built-in catalog only:
 
 ```text
-Use $factor-seed-ideation. I have open, high, low, close, and volume fields.
+Use $factor-idea-generation. I have open, high, low, close, and volume fields.
 Generate 10 initial factor ideas with concrete factor_shape definitions, run the required checks, and shortlist 3 candidates.
 ```
 
 Add one research report for the current run:
 
 ```text
-Use $factor-seed-ideation and read /path/to/research_report.pdf.
+Use $factor-idea-generation and read /path/to/research_report.pdf.
 Extract temporary lenses according to custom_lens_schema.md, combine them with applicable built-in lenses, and generate 5 ideas.
 Preserve lens origin, source IDs, and evidence scope.
 ```
@@ -59,7 +59,7 @@ Preserve lens origin, source IDs, and evidence scope.
 Load a reusable Lens Pack:
 
 ```text
-Use $factor-seed-ideation and load /path/to/my_custom_lenses.yaml.
+Use $factor-idea-generation and load /path/to/my_custom_lenses.yaml.
 Merge valid custom lenses with the built-in catalog, check field feasibility and duplication, and generate 8 ideas with provenance.
 ```
 

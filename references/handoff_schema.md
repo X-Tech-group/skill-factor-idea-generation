@@ -1,6 +1,6 @@
 # Handoff Schema
 
-这个文件定义 `factor-seed-ideation` 与 `factor-pool-evolution` 之间的交接格式。
+这个文件定义 `factor-idea-generation` 与 `factor-pool-evolution` 之间的交接格式。
 
 只有通过字段、未来信息、逻辑一致性和重复性自检的 shortlist 候选，才应转换为可执行 seed factor。
 
@@ -25,7 +25,7 @@
       "formula": "negative_return_3d * volume_shock_3d * volume_decay_gate",
       "code": "def factor_volume_exhaustion_reversal(df):\n    data = df.copy()\n    ordered = data.sort_values(['instrument', 'date'])\n    grouped = ordered.groupby('instrument', group_keys=False)\n    ret_3d = grouped['close'].pct_change(3)\n    vol_avg_20d = grouped['volume'].transform(lambda s: s.rolling(20, min_periods=10).mean())\n    volume_shock = ordered['volume'] / vol_avg_20d.replace(0, np.nan)\n    volume_decay = -grouped['volume'].pct_change(3)\n    values = (-ret_3d) * volume_shock * volume_decay.clip(lower=0)\n    values = values.replace([np.inf, -np.inf], np.nan)\n    return values.reindex(df.index)\n",
       "metadata": {
-        "source_skill": "factor-seed-ideation",
+        "source_skill": "factor-idea-generation",
         "source_layer": "price_volume_dynamics",
         "source_idea": "seed_volume_exhaustion_reversal",
         "source_lenses": [
